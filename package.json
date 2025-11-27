@@ -1,0 +1,19 @@
+{
+  "name": "practica2_web-server",
+  "version": "0.0.1",
+  "description": "Proyecto de Web-Server para NodeJS",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js"
+  },
+  "author": "Dario",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "env-var": "^7.5.0",
+    "express": "^5.1.0"
+  }
+}
